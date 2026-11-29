@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Observatório | Biodiversidade Local</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="observatorio">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero page-hero-observe"><div class="container"><span class="eyebrow eyebrow-light">DADOS E DESCOBERTAS</span><h1>Observar para<br><em>compreender.</em></h1><p>Um painel demonstrativo para visualizar informações sobre a diversidade de espécies.</p></div></section>
+    <section class="section container">
+      <div class="section-title-row"><div><span class="eyebrow">PAINEL DEMONSTRATIVO</span><h2>Observatório da biodiversidade</h2><p class="muted">Indicadores calculados a partir do pequeno catálogo de exemplo deste protótipo.</p></div><span class="map-tag">DADOS DE EXEMPLO</span></div>
+      <div class="metric-grid">
+        <article class="metric-card"><span>Espécies no catálogo</span><strong id="metric-species">—</strong><small>Registros de demonstração</small></article>
+        <article class="metric-card"><span>Grupos representados</span><strong id="metric-groups">—</strong><small>Grupos taxonômicos simplificados</small></article>
+        <article class="metric-card"><span>Estados da Caatinga</span><strong>9</strong><small>Área de abrangência do bioma</small></article>
+      </div>
+      <div class="dashboard-grid">
+        <article class="panel"><div class="panel-heading"><div><span class="eyebrow">COMPOSIÇÃO DO ACERVO</span><h3>Espécies por grupo</h3></div></div><div id="group-chart" class="bar-chart"></div></article>
+        <article class="panel insight-panel"><span class="eyebrow">POR QUE ISSO IMPORTA?</span><h3>Dados ajudam a contar histórias.</h3><p>Quando observações são registradas com data, local e identificação confiável, elas podem ajudar pesquisadores e comunidades a compreender a distribuição das espécies e as mudanças nos ambientes.</p><a class="arrow-link" href="contribua.html">Saiba como contribuir <span>→</span></a></article>
+      </div>
+      <p class="demo-disclaimer">Atenção: os números deste painel não são estimativas da biodiversidade total da Caatinga. Eles refletem apenas os itens cadastrados como exemplo no protótipo.</p>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/data.js"></script><script src="assets/app.js"></script>
+</body>
+</html>

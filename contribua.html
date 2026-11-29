@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contribua | Biodiversidade Local</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="contribua">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero page-hero-contribute"><div class="container"><span class="eyebrow eyebrow-light">CIÊNCIA CIDADÃ</span><h1>Compartilhe<br><em>uma descoberta.</em></h1><p>Uma observação pode despertar curiosidade, aproximar pessoas da natureza e inspirar novas perguntas.</p></div></section>
+    <section class="section container contribute-layout">
+      <div class="contribute-copy"><span class="eyebrow">PARTICIPE DO PROJETO</span><h2>Você também pode ajudar a conhecer a Caatinga.</h2><p>Este formulário simula o envio de uma observação. Na versão futura, os registros poderão ser armazenados e avaliados por uma equipe responsável.</p><div class="guideline"><strong>Antes de registrar</strong><ul><li>Observe sem capturar ou perturbar o organismo.</li><li>Não toque em animais desconhecidos.</li><li>Registre o local de forma aproximada.</li><li>Não publique ninhos ou espécies vulneráveis em locais precisos.</li></ul></div></div>
+      <form id="observation-form" class="form-card">
+        <h3>Nova observação</h3><p class="muted small">Campos com * são obrigatórios.</p>
+        <label>O que você observou? *<input name="organism" required placeholder="Ex.: um pássaro, uma árvore..."></label>
+        <label>Grupo<select name="group" required><option value="">Selecione</option><option>Ave</option><option>Mamífero</option><option>Réptil</option><option>Anfíbio</option><option>Peixe</option><option>Inseto / invertebrado</option><option>Planta</option><option>Fungo</option><option>Não sei identificar</option></select></label>
+        <div class="form-row"><label>Município<input name="city" required placeholder="Município"></label><label>Estado<select name="state" required><option value="">UF</option><option>AL</option><option>BA</option><option>CE</option><option>MA</option><option>MG</option><option>PB</option><option>PE</option><option>PI</option><option>RN</option><option>SE</option></select></label></div>
+        <label>Data da observação<input name="date" type="date" required></label>
+        <label>Descrição<textarea name="description" rows="4" placeholder="Conte o que você percebeu..."></textarea></label>
+        <label class="consent"><input type="checkbox" required> Confirmo que não capturei nem prejudiquei o organismo observado.</label>
+        <button class="button button-dark button-full" type="submit">Enviar observação <span>↗</span></button>
+        <p class="form-feedback" id="form-feedback" role="status"></p>
+        <p class="tiny muted">Protótipo: os dados não são enviados a um servidor nem ficam salvos após fechar a página.</p>
+      </form>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/data.js"></script><script src="assets/app.js"></script>
+</body>
+</html>

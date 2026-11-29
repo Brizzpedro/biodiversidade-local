@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa de ocorrências | Biodiversidade Local</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+</head>
+<body data-page="mapa">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero page-hero-map"><div class="container"><span class="eyebrow eyebrow-light">DISTRIBUIÇÃO GEOGRÁFICA</span><h1>A Caatinga<br><em>em perspectiva.</em></h1><p>Explore pontos ilustrativos de observação distribuídos pelo território do bioma.</p></div></section>
+    <section class="section container">
+      <div class="section-title-row"><div><span class="eyebrow">EXPLORAÇÃO GEOGRÁFICA</span><h2>Mapa de ocorrências</h2><p class="muted">Os marcadores abaixo são ilustrativos e não representam registros científicos confirmados.</p></div><span class="map-tag">DADOS DE DEMONSTRAÇÃO</span></div>
+      <div class="map-layout"><div id="biodiversity-map" class="map-frame" role="application" aria-label="Mapa ilustrativo da Caatinga"></div><aside class="map-aside"><h3>Pontos em destaque</h3><div id="map-points"></div><div class="map-legend"><span class="legend-dot"></span> Ponto ilustrativo</div><p class="small muted">A localização dos pontos foi generalizada para fins de apresentação. Não utilize este mapa para decisões de conservação ou pesquisa de campo.</p></aside></div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="assets/data.js"></script><script src="assets/app.js"></script>
+</body>
+</html>

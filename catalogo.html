@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de espécies | Biodiversidade Local</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="catalogo">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero page-hero-catalog">
+      <div class="container"><span class="eyebrow eyebrow-light">ENCICLOPÉDIA DA CAATINGA</span><h1>Conheça quem<br><em>vive por aqui.</em></h1><p>Explore algumas das espécies que compõem a riqueza natural da Caatinga brasileira.</p></div>
+    </section>
+    <section class="section container catalog-section">
+      <div class="catalog-top"><div><span class="eyebrow">ACERVO DEMONSTRATIVO</span><h2>Catálogo de espécies</h2><p class="muted">Pesquise por nome ou explore os grupos.</p></div><div class="result-count" id="result-count"></div></div>
+      <div class="catalog-controls">
+        <label class="search-box"><span>⌕</span><input id="species-search" type="search" placeholder="Buscar espécie, nome científico..." aria-label="Buscar espécie"></label>
+        <div class="filter-row" id="category-filters">
+          <button class="filter-chip active" data-category="Todas">Todas</button>
+          <button class="filter-chip" data-category="Mamíferos">Mamíferos</button>
+          <button class="filter-chip" data-category="Aves">Aves</button>
+          <button class="filter-chip" data-category="Répteis">Répteis</button>
+          <button class="filter-chip" data-category="Plantas">Plantas</button>
+        </div>
+      </div>
+      <div class="species-grid catalog-grid" id="catalog-grid"></div>
+      <div class="empty-state hidden" id="empty-state"><span>⌕</span><h3>Nenhuma espécie encontrada</h3><p>Tente outro nome ou escolha uma categoria diferente.</p></div>
+      <p class="demo-disclaimer">Este catálogo contém exemplos para demonstração do protótipo. As fichas devem ser revisadas e complementadas com fontes científicas antes de uma publicação definitiva.</p>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/data.js"></script><script src="assets/app.js"></script>
+</body>
+</html>
